@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Fetch_data_lab",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
